@@ -21,4 +21,4 @@ At each turn, choose one of the following commands:
 ## How to Run
 1. Clone this repository:
 ```bash
-git clone [https://github.com/rajtiramkumarpravin-debug/gold-and-secrets-python.git](https://github.com/rajtiramkumarpravin-debug/gold-and-secrets-python.git)
+git clone https://github.com/rajtiramkumarpravin-debug/gold-and-secrets-python.git

@@ -22,3 +22,14 @@ At each turn, choose one of the following commands:
 1. Clone this repository:
 ```bash
 git clone https://github.com/rajtiramkumarpravin-debug/gold-and-secrets-python.git
+```
+2. Navigate into the folder:
+```bash
+cd gold-and-secrets-python
+```
+
+3. Run the game:
+```bash
+python main.py
+```
+
